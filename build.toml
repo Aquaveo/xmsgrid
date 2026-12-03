@@ -14,7 +14,7 @@ if (NOT MSVC)
 endif()
 """
 
-xms_dependencies = [{ name = "xmscore", version = "7.0.13" }]
+xms_dependencies = [{ name = "xmscore", version = "7.1.0" }]
 
 python_namespaced_dir = "grid"
 
@@ -112,3 +112,4 @@ pybind_headers = [
 python_versions = ["3.10", "3.13", "3.14"]
 mac_python_versions = ["3.13", "3.14"]
 linux_python_versions = ["3.13", "3.14"]
+windows_wheel_repair = true
